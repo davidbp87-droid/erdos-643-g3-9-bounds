@@ -1,0 +1,9 @@
+Search summary, 24 December 2026 (nice -n 10, shared CPU).
+
+CP-SAT (search_cp.py encoding: x_A per triple, x_A+x_B+x_C+x_D <= 3
+per forbidden quadruple; two disjoint triples fixed by relabelling,
+valid since an intersecting family has <= C(8,2)=28 < 31 triples),
+target >=31 triples: UNKNOWN after 1700 s.
+Annealing at size 31 repeatedly reached exactly 1 forbidden
+configuration, never 0. HiGHS MILP maximisation: incumbent 30,
+dual bound 49 after 100 s. Existence of 31 triples remains open here.

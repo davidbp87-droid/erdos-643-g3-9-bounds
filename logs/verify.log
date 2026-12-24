@@ -1,0 +1,6 @@
+witness: 30 triples on 9 vertices, forbidden configurations=0
+count check: C(8,2) + floor(8/3) = 28 + 2 = 30
+negative control all 84 triples: triples=84 violations=3780 rejected=True
+negative control witness plus triple {1,2,4}: triples=31 violations=5 rejected=True
+negative control witness plus {1,4,7}: triples=31 violations=2 rejected=True
+ALL CHECKS PASS
